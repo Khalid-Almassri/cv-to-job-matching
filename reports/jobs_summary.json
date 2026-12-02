@@ -1,0 +1,34 @@
+{
+  "raw": 123849,
+  "dropped_missing_text": 7,
+  "dropped_length_or_empty_title": 1570,
+  "dropped_non_english": 166,
+  "dropped_duplicates": 18916,
+  "final": 103190,
+  "with_industry": 101957,
+  "with_function": 101546,
+  "industry_source": {
+    "job": 101863,
+    "null": 1233,
+    "company": 94
+  },
+  "section_coverage": {
+    "sec_intro": 0.858,
+    "sec_responsibilities": 0.571,
+    "sec_qualifications": 0.561,
+    "sec_skills": 0.079,
+    "sec_benefits": 0.243,
+    "sec_company": 0.118,
+    "sec_eeo": 0.425
+  },
+  "seniority_counts": {
+    "entry": 29349,
+    "senior": 23799,
+    "mid": 21903,
+    "lead": 19776,
+    "director": 4062,
+    "executive": 2348,
+    "intern": 1953
+  },
+  "median_tokens": 397.0
+}

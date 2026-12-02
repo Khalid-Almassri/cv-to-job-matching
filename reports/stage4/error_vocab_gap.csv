@@ -1,0 +1,7 @@
+direction,group,n_pairs,share_of_exact_hits,mean_cosine,mean_term_recall,with_synonym_gap,top_synonym_gaps
+cv2job,BM25 rank 11-100,377,0.2428,0.1802,0.1756,0.0451,personnel ↔ human resources (3); certified public accountant ↔ cpa (2); federal aviation administration ↔ faa (2); user experience ↔ ux (2); coach ↔ trainer (2); trainer ↔ coach (2)
+cv2job,found by BM25 top-10,82,0.0528,0.2169,0.1945,0.0854,human resources ↔ personnel (3); instructor ↔ teacher (2); accounting clerk ↔ bookkeeper (1); coach ↔ trainer (1)
+cv2job,vocab-gap miss (not in BM25 top-100),1094,0.7044,0.1313,0.1355,0.0393,advocate ↔ attorney (8); sales associate ↔ sales representative (5); human resources ↔ personnel (4); chef ↔ cook (3); instructor ↔ teacher (3); personnel ↔ human resources (3)
+job2cv,BM25 rank 11-100,1588,0.5188,0.1071,0.2075,0.0699,cook ↔ chef (45); attorney ↔ advocate (16); generally accepted accounting principles ↔ gaap (8); trainer ↔ coach (6); microsoft excel ↔ ms excel (5); human resources ↔ personnel (5)
+job2cv,found by BM25 top-10,818,0.2672,0.148,0.2625,0.055,cook ↔ chef (12); faa ↔ federal aviation administration (4); registered nurse ↔ rn (3); coach ↔ trainer (3); talent acquisition ↔ recruiter (3); trainer ↔ coach (3)
+job2cv,vocab-gap miss (not in BM25 top-100),655,0.214,0.067,0.146,0.0824,attorney ↔ advocate (20); cook ↔ chef (15); human resources ↔ personnel (4); crm ↔ customer relationship management (3); software engineer ↔ developer (2); trainer ↔ coach (2)

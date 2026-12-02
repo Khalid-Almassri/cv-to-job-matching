@@ -1,0 +1,64 @@
+{
+  "jobs_in": 103190,
+  "jobs_kept": 66235,
+  "jobs_dropped": 36955,
+  "jobs_capped_out": 0,
+  "signals": [
+    "title",
+    "function",
+    "industry",
+    "classifier",
+    "embedding"
+  ],
+  "drop_reasons": {
+    "struct_hit_not_supported_by_semantics": 27522,
+    "title_hit_low_confidence": 4105,
+    "out_of_scope_title": 3641,
+    "unrelated_low_evidence": 1687
+  },
+  "decision_paths": {
+    "title": 62486,
+    "function/industry+semantic": 3748,
+    "semantic_only": 1
+  },
+  "tiers": {
+    "strong": 43738,
+    "weak": 22497
+  },
+  "kept_per_category": {
+    "HEALTHCARE": 15662,
+    "INFORMATION-TECHNOLOGY": 12214,
+    "SALES": 7787,
+    "ENGINEERING": 7458,
+    "ACCOUNTANT": 3483,
+    "CONSTRUCTION": 2208,
+    "FINANCE": 2187,
+    "DIGITAL-MEDIA": 2072,
+    "HR": 1792,
+    "ADVOCATE": 1785,
+    "TEACHER": 1294,
+    "BPO": 1283,
+    "CONSULTANT": 1213,
+    "DESIGNER": 1169,
+    "CHEF": 962,
+    "BANKING": 898,
+    "BUSINESS-DEVELOPMENT": 819,
+    "AUTOMOBILE": 621,
+    "PUBLIC-RELATIONS": 488,
+    "FITNESS": 255,
+    "AVIATION": 227,
+    "ARTS": 140,
+    "AGRICULTURE": 119,
+    "APPAREL": 99
+  },
+  "with_secondary_category": 14382,
+  "jobs_all_zero_after_filter": 0,
+  "qrels_rows": 228841,
+  "signal_agreement": {
+    "title (argmax == label, where signal present)": 0.949,
+    "function (argmax == label, where signal present)": 0.635,
+    "industry (argmax == label, where signal present)": 0.546,
+    "classifier (argmax == label, where signal present)": 0.592,
+    "embedding (argmax == label, where signal present)": 0.664
+  }
+}

@@ -1,0 +1,236 @@
+# =====================================================================
+# Semantic Resume-to-Job Matching & Skill-Gap Mining — global config
+# All paths are relative to the project root.
+# =====================================================================
+
+project:
+  name: skill-bridge
+  seed: 42
+  log_dir: logs
+  log_level: INFO
+
+paths:
+  raw_dir: data/raw
+  interim_dir: data/interim
+  processed_dir: data/processed
+  reports_dir: reports
+  models_dir: models
+  # Raw inputs (populated by `python -m src.data_prep.download_data`)
+  resumes_csv: data/raw/resume-dataset/Resume/Resume.csv
+  linkedin_dir: data/raw/linkedin-job-postings
+  esco_dir: data/raw/esco            # ESCO CSV bulk export (manual download, see README)
+  # Outputs of the data-prep stage
+  resumes_clean: data/processed/resumes_clean.parquet
+  jobs_clean: data/interim/jobs_clean.parquet
+  jobs_aligned_all: data/interim/jobs_aligned_all.parquet     # every job with its scores (incl. dropped)
+  jobs_aligned: data/processed/jobs_aligned.parquet           # filtered retrieval corpus
+  category_qrels: data/processed/qrels_category.csv           # (job_id, cv_category, rel>0)
+  job_embeddings_cache: data/interim/job_embeddings_minilm.npy
+
+datasets:
+  kaggle:
+    resumes: snehaanbhawal/resume-dataset
+    linkedin: arshkon/linkedin-job-postings
+
+# ---------------------------------------------------------------------
+# Text normalisation (shared by resumes and jobs)
+# ---------------------------------------------------------------------
+text:
+  lowercase_lex: true          # `text_lex` field is lower-cased; `text_clean` keeps case for transformers
+  normalize_tech_tokens: true  # C++ -> cplusplus, C# -> csharp, .NET -> dotnet ... in `text_lex`
+  expand_acronyms: false       # keep OFF for data prep so Stage 4 can measure lexical/synonym mismatch
+  remove_urls_emails_phones: true
+
+# ---------------------------------------------------------------------
+# Resumes (LiveCareer)
+# ---------------------------------------------------------------------
+resumes:
+  min_chars: 300               # CVs shorter than this after cleaning are dropped
+  drop_duplicates: true
+  # LiveCareer CVs begin with a header title that usually *contains the category name*
+  # (e.g. "ACCOUNTANT", "HR MANAGER"). Keeping it in the body leaks the label into
+  # Stage-1 classifiers, so it is stored separately in `cv_title` and removed from `text_*`.
+  strip_title_header: true
+  split:
+    train: 0.70
+    val: 0.15
+    test: 0.15
+
+# ---------------------------------------------------------------------
+# Jobs (LinkedIn 2023-2024)
+# ---------------------------------------------------------------------
+jobs:
+  min_desc_chars: 300
+  max_desc_chars: 20000
+  drop_duplicates: true        # on (normalised title, company, description hash)
+  require_english: true        # cheap ASCII/stopword heuristic
+
+# ---------------------------------------------------------------------
+# Stage-2 taxonomy alignment (LinkedIn -> LiveCareer categories)
+# ---------------------------------------------------------------------
+alignment:
+  # Fusion weights for per-category evidence (re-normalised over the signals actually used)
+  weights:
+    title: 0.40       # rule-based title patterns (most precise)
+    function: 0.15    # LinkedIn job-function codes (jobs/job_skills.csv)
+    industry: 0.15    # LinkedIn industries (company-level, noisy)
+    classifier: 0.15  # TF-IDF + LogReg trained on CV train split, applied to job text
+    embedding: 0.15   # cosine(job, CV-category centroid) with a sentence encoder
+  use_embeddings: true
+  embedding_model: sentence-transformers/all-MiniLM-L6-v2
+  embedding_batch_size: 128
+  embedding_max_seq_length: 256
+  embedding_temperature: 0.05    # softmax temperature over cosine similarities
+  job_text_chars_for_semantics: 2000
+  # Keep / tier decision
+  min_confidence: 0.30           # fused score of the assigned category
+  strong_confidence: 0.55        # >= this AND title hit -> "strong"
+  semantic_only_min_prob: 0.60   # semantic-only jobs need clf AND emb agreeing with >= this prob
+  industry_needs_semantic_topk: 3  # industry/function-only jobs need the category in semantic top-k
+  secondary_min_score: 0.25      # 2nd category kept as `secondary_category` (gives rel=1)
+  # Corpus size control (null = keep everything that passes the relevance filter)
+  max_jobs_per_category: null
+  # Validation sample for manual precision checks
+  validation_per_category: 10
+  validation_borderline: 60
+
+# Proxy relevance grades
+relevance:
+  exact_strong: 2      # same category & strong alignment
+  exact_weak: 1        # same category, weak alignment
+  adjacent: 1          # adjacent category (see ADJACENT_CATEGORIES)
+  secondary: 1         # CV category equals job's secondary category
+
+# ---------------------------------------------------------------------
+# Stage 1 – CV categorisation
+# ---------------------------------------------------------------------
+stage1:
+  reports_dir: reports/stage1
+  models_dir: models/stage1
+  label_col: category
+  tfidf:
+    word_ngram: [1, 2]
+    char_ngram: [3, 5]
+    word_max_features: 200000
+    char_max_features: 300000
+    min_df: 2
+    max_df: 0.9
+    lr_C_grid: [1, 5, 20, 50, 100, 200, 500]
+    svm_C_grid: [0.1, 0.5, 1, 2, 5, 10, 20]
+  sbert:
+    models: [sentence-transformers/all-MiniLM-L6-v2]   # add BAAI/bge-base-en-v1.5 (~5x slower on CPU)
+    chunk_words: 200          # long CVs are split into word windows and mean-pooled
+    chunk_stride: 150
+    max_seq_length: 256
+    batch_size: 64
+    lr_C_grid: [0.1, 0.5, 1, 2, 5, 10, 20]
+    mlp_hidden: [256]
+    mlp_alpha_grid: [0.0001, 0.001, 0.01]
+  bert:
+    model_name: bert-base-uncased
+    truncation: head_tail     # head_tail | sliding_window
+    max_length: 512
+    head_tokens: 128          # head+tail: first 128 + last 382 tokens (Sun et al., 2019)
+    window_stride: 256        # sliding_window: token stride between chunks (logits mean-pooled per CV)
+    epochs: 5
+    lr: 2.0e-5
+    batch_size: 16
+    grad_accum_steps: 1
+    warmup_ratio: 0.1
+    weight_decay: 0.01
+    class_weighted_loss: true # helps BPO (22 CVs) / AUTOMOBILE (36 CVs)
+    early_stopping_patience: 2
+    fp16: true                # used only when CUDA is available
+    num_workers: 2
+
+# ---------------------------------------------------------------------
+# Stage 3 – bidirectional retrieval, re-ranking, skill gap
+# ---------------------------------------------------------------------
+stage3:
+  runs_dir: outputs/runs
+  reports_dir: reports/stage3
+  top_k: 100                 # depth stored for first-stage methods
+  rerank_k: 50               # bi-encoder candidates re-ranked by the cross-encoder
+  cv2job:
+    query_splits: [test]     # 373 test CVs query the 66k aligned jobs
+  job2cv:
+    corpus_splits: [val, test]   # train CVs are kept out (reserved for cross-encoder fine-tuning)
+    queries_per_category: 42     # ~1,000 stratified job queries
+  tfidf:
+    ngram_range: [1, 2]
+    min_df: 2
+    max_df: 0.8
+  bm25:
+    k1: 1.5
+    b: 0.75
+    epsilon: 0.25            # rank_bm25 idf floor
+    remove_stopwords: true
+  dense:
+    model: sentence-transformers/all-MiniLM-L6-v2   # must match the cached Stage-1/2 embeddings
+  cross_encoder:
+    model: cross-encoder/ms-marco-MiniLM-L-6-v2
+    max_length: 512
+    batch_size: 32
+    query_chars: 1000        # CV / job "profile" text budget per side (~230 word-pieces each)
+    doc_chars: 1000
+  # ---- skill-gap mining ----
+  skills:
+    out_dir: outputs/skill_gap
+    cache_dir: data/interim/skills
+    pairs_direction: cv2job          # pairs are taken from the re-ranked runs of this direction
+    pairs_run: biencoder_crossencoder
+    pairs_top_n: 5                   # top-N jobs per test CV (373 x 5 = 1,865 pairs)
+    min_alias_chars: 3               # shorter ESCO aliases are ignored unless whitelisted
+    alias_whitelist: [r, c, go, ai, ml, ux, ui, qa, hr, pr, bi, cad, sql, sap, aws, gcp, seo, crm, erp]
+    alias_blocklist: [call, pos, sap, design, lead, plan, schedule, email, integrity, care, stand, clean, activity, brands, windows]  # ambiguous surface forms
+    max_alias_doc_freq: 0.20         # aliases found in >20% of sampled documents are too generic -> dropped
+    doc_freq_sample: 3000
+    fuzzy_threshold: 90              # rapidfuzz token_sort_ratio for skill-list items
+    ner_models: [jjzha/jobbert_skill_extraction, jjzha/jobbert_knowledge_extraction]
+    ner_max_tokens: 500
+    ner_batch_size: 16
+    ner_link_threshold: 0.70         # cosine(span, ESCO label) to normalise an NER span to ESCO
+    embedding_model: sentence-transformers/all-MiniLM-L6-v2
+    free_span_min_df: 3              # unlinked NER spans must recur in >= 3 extracted documents
+    free_span_drop_regex: 'degree|diploma|\bged\b|bachelor|master|associate s|university|college|years? of|experience|skills?$|ability|motivated|player|starter|oriented'
+    transfer_threshold: 0.65         # cosine for "transferable / adjacent" skills
+    transversal_weight: 0.5          # weight of ESCO transversal skills in the coverage score
+    transferable_credit: 0.5         # credit for a missing skill covered by an adjacent CV skill
+  # ---- cross-encoder fine-tuning on proxy category pairs (run on Colab GPU) ----
+  ce_finetune:
+    base_model: cross-encoder/ms-marco-MiniLM-L-6-v2
+    bundle_dir: colab/stage3_ce_bundle     # prepared locally, zipped for Colab
+    model_dir: models/stage3/crossencoder_ft
+    train_cv_splits: [train]               # never the val/test CVs used in evaluation
+    per_cv:                                # pairs sampled per training CV (graded labels rel/2)
+      rel2: 4                              # same category, strong alignment
+      rel1: 2                              # weak / adjacent / secondary
+      hard_neg: 3                          # rel=0 jobs ranked high by the bi-encoder
+      rand_neg: 3                          # random rel=0 jobs
+    hard_neg_pool: 100                     # bi-encoder depth searched for hard negatives
+    bidirectional: true                    # also add (job, cv) pairs so one model serves both directions
+    epochs: 2
+    lr: 2.0e-5
+    batch_size: 32
+    max_length: 512
+    warmup_ratio: 0.1
+    weight_decay: 0.01
+    fp16: true
+
+# ---------------------------------------------------------------------------
+# Stage 4 – evaluation and error analysis
+# ---------------------------------------------------------------------------
+stage4:
+  reports_dir: reports/stage4
+  methods: [tfidf, bm25, biencoder, crossencoder, crossencoder_ft]
+  reference_method: crossencoder_ft      # compared against every other method
+  metrics: [P@5, P@10, nDCG@5, nDCG@10, MRR]
+  bootstrap_samples: 2000                # 95% CI of the mean (percentile bootstrap)
+  permutation_samples: 10000             # paired randomisation test, Holm-corrected
+  errors:
+    top_k: 10                            # results inspected per query
+    seniority_gap: 2                     # |level difference| >= this counts as a mismatch
+    lexical_quantile: 0.5                # FP as lexically similar as the median true match -> lexical false friend
+    vocab_gap_depth: 100                 # relevant doc missing from the lexical top-N -> vocabulary-gap miss
+    low_ndcg: 0.2                        # "failed query" threshold for nDCG@10
+    n_examples: 4                        # example cards per failure type

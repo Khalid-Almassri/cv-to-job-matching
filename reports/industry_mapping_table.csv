@@ -1,0 +1,389 @@
+industry,n_jobs,kept_rate,mapped_categories
+Hospitals and Health Care,15647,0.811,HEALTHCARE:1.0
+IT Services and IT Consulting,8948,0.763,INFORMATION-TECHNOLOGY:1.0; CONSULTANT:0.4
+Staffing and Recruiting,7055,0.68,
+Financial Services,5784,0.62,FINANCE:0.8; BANKING:0.6
+Retail,5453,0.598,SALES:0.6
+Software Development,4190,0.737,INFORMATION-TECHNOLOGY:1.0
+Manufacturing,3088,0.604,ENGINEERING:0.5
+Construction,2990,0.724,CONSTRUCTION:1.0
+Insurance,2216,0.579,FINANCE:0.6; SALES:0.3
+Banking,2187,0.694,BANKING:1.0; FINANCE:0.5
+Pharmaceutical Manufacturing,2056,0.477,HEALTHCARE:0.5; ENGINEERING:0.3
+Hospitality,1890,0.41,CHEF:0.5
+Real Estate,1888,0.449,SALES:0.5
+Non-profit Organizations,1853,0.406,
+Biotechnology Research,1745,0.472,HEALTHCARE:0.4; ENGINEERING:0.3
+Food and Beverage Services,1632,0.473,CHEF:0.9
+Higher Education,1572,0.475,TEACHER:0.8
+Business Consulting and Services,1561,0.682,CONSULTANT:1.0; BUSINESS-DEVELOPMENT:0.3
+Motor Vehicle Manufacturing,1531,0.626,AUTOMOBILE:0.8; ENGINEERING:0.5
+Medical Equipment Manufacturing,1456,0.621,HEALTHCARE:0.5; ENGINEERING:0.5
+Government Administration,1447,0.417,
+Defense and Space Manufacturing,1394,0.614,ENGINEERING:0.6; AVIATION:0.5
+Accounting,1375,0.829,ACCOUNTANT:1.0; FINANCE:0.4
+Industrial Machinery Manufacturing,1373,0.614,ENGINEERING:0.7
+"Technology, Information and Internet",1301,0.669,INFORMATION-TECHNOLOGY:0.9
+Food and Beverage Manufacturing,1288,0.393,CHEF:0.3; AGRICULTURE:0.3; ENGINEERING:0.3
+Wellness and Fitness Services,1281,0.756,FITNESS:1.0
+"Transportation, Logistics, Supply Chain and Storage",1275,0.362,
+Advertising Services,1271,0.696,DIGITAL-MEDIA:0.9; PUBLIC-RELATIONS:0.4; DESIGNER:0.3
+"Appliances, Electrical, and Electronics Manufacturing",1218,0.64,ENGINEERING:0.7
+Telecommunications,1198,0.662,INFORMATION-TECHNOLOGY:0.6; ENGINEERING:0.3
+Civil Engineering,1179,0.779,ENGINEERING:0.9; CONSTRUCTION:0.6
+Oil and Gas,1073,0.562,ENGINEERING:0.6
+"Technology, Information and Media",1031,0.72,INFORMATION-TECHNOLOGY:0.7; DIGITAL-MEDIA:0.4
+Information Services,1026,0.797,INFORMATION-TECHNOLOGY:0.8
+Medical Practices,995,0.843,HEALTHCARE:1.0
+Law Practice,971,0.882,ADVOCATE:1.0
+Utilities,959,0.599,ENGINEERING:0.6
+Aviation and Aerospace Component Manufacturing,956,0.577,AVIATION:0.9; ENGINEERING:0.5
+Chemical Manufacturing,915,0.508,ENGINEERING:0.6
+Retail Apparel and Fashion,902,0.681,APPAREL:1.0; SALES:0.4
+Environmental Services,877,0.502,ENGINEERING:0.5; AGRICULTURE:0.2
+Truck Transportation,852,0.448,
+Legal Services,817,0.865,ADVOCATE:1.0
+Wholesale Building Materials,783,0.465,CONSTRUCTION:0.5; SALES:0.4
+Entertainment Providers,745,0.546,ARTS:0.6; DIGITAL-MEDIA:0.4
+Mental Health Care,672,0.734,HEALTHCARE:1.0
+Research Services,661,0.469,CONSULTANT:0.3
+Human Resources Services,612,0.704,HR:1.0
+Education Administration Programs,610,0.748,TEACHER:0.9
+Consumer Services,604,0.563,BPO:0.3; SALES:0.3
+Engineering Services,604,0.846,ENGINEERING:1.0
+Restaurants,604,0.513,CHEF:1.0
+Facilities Services,586,0.408,
+Investment Management,580,0.707,FINANCE:1.0
+Computer and Network Security,580,0.8,INFORMATION-TECHNOLOGY:1.0
+Information Technology & Services,561,0.788,INFORMATION-TECHNOLOGY:1.0; CONSULTANT:0.3
+Investment Banking,557,0.632,BANKING:0.9; FINANCE:0.8
+Machinery Manufacturing,525,0.596,ENGINEERING:0.7
+Airlines and Aviation,506,0.605,AVIATION:1.0
+Packaging and Containers Manufacturing,496,0.413,ENGINEERING:0.4
+Architecture and Planning,486,0.776,DESIGNER:0.7; CONSTRUCTION:0.4; ENGINEERING:0.3
+Wholesale,483,0.455,SALES:0.5
+Civic and Social Organizations,475,0.255,
+Semiconductor Manufacturing,473,0.776,ENGINEERING:0.8
+Primary and Secondary Education,458,0.723,TEACHER:1.0
+Automation Machinery Manufacturing,437,0.691,ENGINEERING:0.8
+Marketing Services,417,0.777,DIGITAL-MEDIA:0.9; PUBLIC-RELATIONS:0.4
+Professional Services,408,0.578,CONSULTANT:0.6
+Individual and Family Services,392,0.518,HEALTHCARE:0.5; ADVOCATE:0.3
+Security and Investigations,377,0.342,
+Computer Hardware Manufacturing,363,0.788,INFORMATION-TECHNOLOGY:0.6; ENGINEERING:0.6
+Design Services,357,0.798,DESIGNER:1.0
+Veterinary Services,353,0.805,HEALTHCARE:0.6; AGRICULTURE:0.3
+Broadcast Media Production and Distribution,334,0.632,DIGITAL-MEDIA:1.0
+Services for Renewable Energy,329,0.729,ENGINEERING:0.6
+Health and Human Services,284,0.771,HEALTHCARE:0.7
+Retail Office Equipment,279,0.534,SALES:0.6
+Travel Arrangements,278,0.442,
+Freight and Package Transportation,261,0.172,
+Public Safety,254,0.445,
+Computers and Electronics Manufacturing,247,0.721,ENGINEERING:0.6; INFORMATION-TECHNOLOGY:0.5
+Renewable Energy Semiconductor Manufacturing,247,0.587,ENGINEERING:0.8
+Education,233,0.738,TEACHER:0.9
+Retail Luxury Goods and Jewelry,229,0.729,APPAREL:0.5; SALES:0.6
+Mining,219,0.498,ENGINEERING:0.5
+Personal Care Product Manufacturing,217,0.525,
+Public Relations and Communications Services,215,0.726,PUBLIC-RELATIONS:1.0; DIGITAL-MEDIA:0.4
+Business Content,207,0.527,DIGITAL-MEDIA:0.5; CONSULTANT:0.3
+Venture Capital and Private Equity Principals,190,0.632,FINANCE:0.9; BUSINESS-DEVELOPMENT:0.3
+Media Production,190,0.616,DIGITAL-MEDIA:1.0
+Plastics Manufacturing,183,0.574,ENGINEERING:0.4
+E-Learning Providers,176,0.489,TEACHER:0.6; INFORMATION-TECHNOLOGY:0.4
+Building Construction,174,0.856,CONSTRUCTION:1.0
+Retail Groceries,170,0.529,SALES:0.4; CHEF:0.3
+Internet Marketplace Platforms,166,0.867,INFORMATION-TECHNOLOGY:0.6; SALES:0.3
+Public Health,163,0.742,HEALTHCARE:0.9
+Warehousing and Storage,163,0.35,
+Paper and Forest Product Manufacturing,162,0.432,AGRICULTURE:0.3; ENGINEERING:0.3
+Events Services,160,0.462,PUBLIC-RELATIONS:0.6; CHEF:0.3
+Government Relations Services,157,0.541,PUBLIC-RELATIONS:0.9; ADVOCATE:0.3
+Capital Markets,153,0.686,FINANCE:0.9; BANKING:0.5
+Furniture and Home Furnishings Manufacturing,153,0.686,
+Spectator Sports,152,0.487,FITNESS:0.5
+IT System Custom Software Development,148,0.872,INFORMATION-TECHNOLOGY:1.0
+Textile Manufacturing,142,0.373,APPAREL:0.9
+Sporting Goods Manufacturing,140,0.7,FITNESS:0.3; SALES:0.3
+Gambling Facilities and Casinos,134,0.47,
+Armed Forces,133,0.474,
+Outsourcing and Offshoring Consulting,131,0.664,BPO:1.0; CONSULTANT:0.4
+Education Management,129,0.837,TEACHER:0.8
+Beverage Manufacturing,118,0.415,
+"Electric Power Transmission, Control, and Distribution",116,0.69,ENGINEERING:0.7
+Human Resources,116,0.69,HR:1.0
+Farming,112,0.482,AGRICULTURE:1.0
+International Trade and Development,111,0.432,BUSINESS-DEVELOPMENT:0.5
+Wireless Services,105,0.743,INFORMATION-TECHNOLOGY:0.6
+Book and Periodical Publishing,98,0.633,DIGITAL-MEDIA:0.6; ARTS:0.3
+Administrative and Support Services,98,0.663,BPO:0.6
+Computer Games,97,0.794,INFORMATION-TECHNOLOGY:0.7; DIGITAL-MEDIA:0.4; DESIGNER:0.3
+Leasing Non-residential Real Estate,97,0.608,SALES:0.4
+Computer Networking Products,95,0.779,INFORMATION-TECHNOLOGY:0.9
+Market Research,95,0.579,CONSULTANT:0.5; DIGITAL-MEDIA:0.3
+Non-profit Organization Management,90,0.356,
+Data Infrastructure and Analytics,88,0.693,INFORMATION-TECHNOLOGY:1.0
+Printing Services,88,0.648,DESIGNER:0.4; DIGITAL-MEDIA:0.3
+Online Audio and Video Media,88,0.705,DIGITAL-MEDIA:1.0
+Electric Power Generation,88,0.761,ENGINEERING:0.7
+Food and Beverage Retail,86,0.605,SALES:0.4; CHEF:0.3
+Professional Training and Coaching,86,0.581,TEACHER:0.5; HR:0.4; CONSULTANT:0.3
+Insurance Agencies and Brokerages,83,0.747,SALES:0.6; FINANCE:0.4
+Electrical Equipment Manufacturing,82,0.756,ENGINEERING:0.7
+Law Enforcement,77,0.312,
+Hospitals,76,0.921,HEALTHCARE:1.0
+Internet News,73,0.411,DIGITAL-MEDIA:0.9
+Automotive,72,0.542,AUTOMOBILE:1.0
+Retail Health and Personal Care Products,72,0.611,HEALTHCARE:0.4; SALES:0.5
+"Agriculture, Construction, Mining Machinery Manufacturing",69,0.739,ENGINEERING:0.5; AGRICULTURE:0.4
+IT System Data Services,68,0.794,INFORMATION-TECHNOLOGY:1.0
+Religious Institutions,67,0.358,
+Apparel & Fashion,64,0.688,APPAREL:1.0
+"Museums, Historical Sites, and Zoos",63,0.413,ARTS:0.9
+Biotechnology,63,0.444,HEALTHCARE:0.4; ENGINEERING:0.3
+Consumer Goods,57,0.579,SALES:0.4
+Hotels and Motels,57,0.509,CHEF:0.4
+HVAC and Refrigeration Equipment Manufacturing,56,0.696,ENGINEERING:0.6; CONSTRUCTION:0.3
+Medical Device,53,0.679,HEALTHCARE:0.5; ENGINEERING:0.5
+Executive Offices,53,0.434,
+Office Administration,51,0.373,BPO:0.4
+Engines and Power Transmission Equipment Manufacturing,51,0.627,ENGINEERING:0.7
+IT System Testing and Evaluation,50,0.74,INFORMATION-TECHNOLOGY:1.0
+"Health, Wellness & Fitness",50,0.64,FITNESS:0.9; HEALTHCARE:0.3
+Retail Pharmacies,50,0.72,HEALTHCARE:0.8; SALES:0.3
+Alternative Medicine,50,0.32,HEALTHCARE:0.8; FITNESS:0.3
+Motor Vehicle Parts Manufacturing,47,0.681,AUTOMOBILE:0.8; ENGINEERING:0.5
+Retail Motor Vehicles,46,0.783,AUTOMOBILE:1.0; SALES:0.4
+Robotics Engineering,45,0.911,ENGINEERING:1.0
+Renewable Energy Equipment Manufacturing,45,0.622,ENGINEERING:0.7
+Maritime Transportation,45,0.489,
+Repair and Maintenance,44,0.386,
+Translation and Localization,43,0.279,DIGITAL-MEDIA:0.3; BPO:0.3
+Musicians,43,0.558,ARTS:1.0
+Food & Beverages,42,0.548,CHEF:0.5
+Food Production,42,0.476,AGRICULTURE:0.5; CHEF:0.3
+"Glass, Ceramics and Concrete Manufacturing",42,0.5,CONSTRUCTION:0.4; ENGINEERING:0.4
+Shipbuilding,41,0.39,ENGINEERING:0.6
+Dairy Product Manufacturing,41,0.39,AGRICULTURE:0.6
+Internet Publishing,40,0.55,DIGITAL-MEDIA:0.9
+Transportation/Trucking/Railroad,39,0.333,
+Fundraising,39,0.436,PUBLIC-RELATIONS:0.6; BUSINESS-DEVELOPMENT:0.4
+Insurance Carriers,38,0.553,FINANCE:0.6
+Wholesale Food and Beverage,38,0.526,
+Operations Consulting,38,0.763,CONSULTANT:1.0
+Philanthropic Fundraising Services,37,0.297,PUBLIC-RELATIONS:0.6; BUSINESS-DEVELOPMENT:0.4
+Fabricated Metal Products,37,0.405,ENGINEERING:0.5
+IT System Operations and Maintenance,36,0.889,INFORMATION-TECHNOLOGY:1.0
+Tobacco Manufacturing,36,0.639,
+Renewable Energy Power Generation,36,0.583,ENGINEERING:0.7
+Railroad Equipment Manufacturing,36,0.444,ENGINEERING:0.6
+Recreational Facilities,35,0.457,FITNESS:0.8
+Social Networking Platforms,35,0.686,INFORMATION-TECHNOLOGY:0.6; DIGITAL-MEDIA:0.5
+"Oil, Gas, and Mining",35,0.714,ENGINEERING:0.6
+International Affairs,35,0.457,
+Building Materials,34,0.441,CONSTRUCTION:0.6
+Public Policy Offices,34,0.353,PUBLIC-RELATIONS:0.5; ADVOCATE:0.3
+Performing Arts,32,0.312,ARTS:1.0
+Strategic Management Services,31,0.613,CONSULTANT:1.0
+Rail Transportation,30,0.433,
+Interior Design,30,0.933,DESIGNER:1.0
+Defense & Space,29,0.448,ENGINEERING:0.6; AVIATION:0.5
+Writing and Editing,29,0.586,DIGITAL-MEDIA:0.6; ARTS:0.4
+Space Research and Technology,29,0.759,ENGINEERING:0.8; AVIATION:0.5
+Nursing Homes and Residential Care Facilities,29,0.862,HEALTHCARE:1.0
+Semiconductors,28,0.679,ENGINEERING:0.8
+Commercial and Service Industry Machinery Manufacturing,28,0.75,
+Renewables & Environment,28,0.714,ENGINEERING:0.6
+"Air, Water, and Waste Program Management",27,0.741,
+Specialty Trade Contractors,27,0.593,CONSTRUCTION:1.0
+Courts of Law,27,0.926,ADVOCATE:1.0
+Agricultural Chemical Manufacturing,25,0.56,AGRICULTURE:0.8
+Military and International Affairs,25,0.4,
+"Movies, Videos, and Sound",25,0.68,DIGITAL-MEDIA:0.9; ARTS:0.4
+Entertainment,25,0.44,ARTS:0.6; DIGITAL-MEDIA:0.4
+Home Health Care Services,24,0.75,HEALTHCARE:1.0
+Chemical Raw Materials Manufacturing,24,0.625,
+Political Organizations,24,0.125,PUBLIC-RELATIONS:0.6
+Security Systems Services,24,0.333,
+"Paint, Coating, and Adhesive Manufacturing",23,0.739,
+Data Security Software Products,23,0.565,INFORMATION-TECHNOLOGY:1.0
+Primary Metal Manufacturing,23,0.478,ENGINEERING:0.4
+Insurance and Employee Benefit Funds,23,0.783,FINANCE:0.5; HR:0.4
+Equipment Rental Services,22,0.636,
+Consumer Electronics,22,0.818,SALES:0.4; ENGINEERING:0.3
+Holding Companies,22,0.273,
+"Retail Appliances, Electrical, and Electronic Equipment",21,0.476,SALES:0.6
+Nanotechnology Research,21,0.619,ENGINEERING:0.7
+Retail Building Materials and Garden Equipment,21,0.524,SALES:0.5; CONSTRUCTION:0.3
+Mechanical Or Industrial Engineering,21,0.762,ENGINEERING:1.0
+Utilities Administration,20,0.6,
+Telephone Call Centers,20,0.85,BPO:1.0
+Wholesale Import and Export,20,0.4,SALES:0.4; BUSINESS-DEVELOPMENT:0.3
+Housing and Community Development,20,0.6,
+Retail Art Supplies,20,0.5,ARTS:0.5; SALES:0.4
+Retail Furniture and Home Furnishings,19,0.895,SALES:0.6
+Apparel Manufacturing,19,0.789,APPAREL:1.0
+Graphic Design,18,0.944,DESIGNER:1.0
+Fisheries,18,0.333,AGRICULTURE:0.8
+Administration of Justice,18,0.667,ADVOCATE:0.8
+IT System Design Services,18,0.944,INFORMATION-TECHNOLOGY:1.0
+Investment Advice,17,0.882,FINANCE:1.0
+Community Development and Urban Planning,17,0.529,
+Office Furniture and Fixtures Manufacturing,16,0.688,
+Golf Courses and Country Clubs,16,0.562,FITNESS:0.5; CHEF:0.3
+Luxury Goods & Jewelry,16,0.625,APPAREL:0.5; SALES:0.5
+Plastics and Rubber Product Manufacturing,16,0.688,
+IT System Training and Support,15,0.867,INFORMATION-TECHNOLOGY:1.0
+Think Tanks,15,0.467,CONSULTANT:0.5
+Newspaper Publishing,15,0.533,DIGITAL-MEDIA:0.7
+Wholesale Alcoholic Beverages,15,0.6,
+Research,15,0.533,
+Metalworking Machinery Manufacturing,14,0.5,
+Robot Manufacturing,14,0.929,ENGINEERING:0.9
+Fire Protection,13,0.615,
+Aviation & Aerospace,13,0.462,AVIATION:1.0; ENGINEERING:0.4
+Metal Treatments,13,0.308,
+Ground Passenger Transportation,12,0.25,
+Transportation Programs,12,0.167,
+Architectural and Structural Metal Manufacturing,12,0.583,ENGINEERING:0.5; CONSTRUCTION:0.4
+Surveying and Mapping Services,12,0.75,ENGINEERING:0.6; CONSTRUCTION:0.5
+"Wholesale Hardware, Plumbing, Heating Equipment",12,0.75,
+Fashion Accessories Manufacturing,12,0.75,APPAREL:0.9
+E-learning,12,0.583,TEACHER:0.6; INFORMATION-TECHNOLOGY:0.4
+"Wholesale Appliances, Electrical, and Electronics",12,0.667,
+Wood Product Manufacturing,11,0.364,
+Industrial Automation,11,0.636,ENGINEERING:0.9
+Audio and Video Equipment Manufacturing,11,0.727,
+Environmental Quality Programs,11,0.091,
+IT System Installation and Disposal,11,0.818,INFORMATION-TECHNOLOGY:1.0
+Photography,11,0.818,ARTS:0.7; DIGITAL-MEDIA:0.5
+Online and Mail Order Retail,11,1.0,SALES:0.5; DIGITAL-MEDIA:0.3
+Solar Electric Power Generation,11,0.818,ENGINEERING:0.7
+Sports and Recreation Instruction,11,0.091,FITNESS:0.9; TEACHER:0.3
+"Farming, Ranching, Forestry",10,0.6,AGRICULTURE:1.0
+School and Employee Bus Services,10,0.4,
+Landscaping Services,10,0.7,AGRICULTURE:0.5
+Wholesale Furniture and Home Furnishings,10,0.8,
+Real Estate and Equipment Rental Services,10,0.4,
+"Physical, Occupational and Speech Therapists",10,0.9,HEALTHCARE:1.0
+Sports Teams and Clubs,10,0.5,FITNESS:0.6
+Natural Gas Distribution,10,0.7,
+Climate Technology Product Manufacturing,9,0.556,
+Design,9,0.889,DESIGNER:1.0
+Cosmetics,9,0.556,SALES:0.4; APPAREL:0.3
+Economic Programs,9,0.222,
+Electric Lighting Equipment Manufacturing,9,0.444,
+Rubber Products Manufacturing,9,0.778,
+Wholesale Motor Vehicles and Parts,9,0.778,AUTOMOBILE:0.8; SALES:0.3
+Measuring and Control Instrument Manufacturing,9,0.778,ENGINEERING:0.7
+Alternative Fuel Vehicle Manufacturing,9,0.889,AUTOMOBILE:0.8; ENGINEERING:0.5
+"Leisure, Travel & Tourism",9,0.333,
+Accessible Architecture and Design,9,1.0,DESIGNER:0.8; CONSTRUCTION:0.3
+Real Estate Agents and Brokers,9,0.889,SALES:0.8
+Wine & Spirits,9,0.444,
+Housing Programs,8,0.5,
+Climate Data and Analytics,8,0.5,INFORMATION-TECHNOLOGY:0.6
+Artists and Writers,8,0.5,ARTS:1.0
+Construction Hardware Manufacturing,8,0.625,CONSTRUCTION:0.5; ENGINEERING:0.4
+Wholesale Metals and Minerals,8,0.75,
+Executive Search Services,8,0.875,HR:0.9
+Wholesale Computer Equipment,8,0.625,
+Computer Networking,8,0.75,INFORMATION-TECHNOLOGY:0.9
+Alternative Dispute Resolution,8,1.0,ADVOCATE:1.0
+Community Services,8,0.25,
+"Claims Adjusting, Actuarial Services",8,0.5,FINANCE:0.6; BPO:0.3
+Commercial Real Estate,8,0.375,SALES:0.5; BUSINESS-DEVELOPMENT:0.3
+Wholesale Luxury Goods and Jewelry,7,0.571,APPAREL:0.4; SALES:0.5
+Trusts and Estates,7,0.286,FINANCE:0.5; ADVOCATE:0.5
+Soap and Cleaning Product Manufacturing,7,0.571,
+Libraries,7,0.429,TEACHER:0.4; ARTS:0.3
+Animal Feed Manufacturing,7,0.429,AGRICULTURE:0.8
+Business Intelligence Platforms,7,0.571,INFORMATION-TECHNOLOGY:1.0
+Computer Hardware,7,1.0,INFORMATION-TECHNOLOGY:0.6; ENGINEERING:0.6
+Dentists,7,0.857,HEALTHCARE:1.0
+Digital Accessibility Services,7,0.857,INFORMATION-TECHNOLOGY:0.6; DESIGNER:0.4
+Forestry and Logging,7,0.429,AGRICULTURE:0.8
+Furniture,7,0.143,
+Retail Office Supplies and Gifts,6,1.0,SALES:0.6
+Oil and Coal Product Manufacturing,6,0.667,
+Consumer Goods Rental,6,0.5,
+Vehicle Repair and Maintenance,6,0.667,AUTOMOBILE:1.0
+Technical and Vocational Training,6,0.667,TEACHER:0.8
+Meat Products Manufacturing,6,0.5,
+Wholesale Petroleum and Petroleum Products,6,0.667,
+Residential Building Construction,6,0.5,CONSTRUCTION:1.0
+Funds and Trusts,5,0.8,FINANCE:0.8; BANKING:0.4
+Sugar and Confectionery Product Manufacturing,5,0.2,
+Wholesale Recyclable Materials,5,0.6,
+Fine Art,5,0.8,ARTS:1.0
+Footwear Manufacturing,5,1.0,APPAREL:0.9
+Program Development,5,0.2,
+Blockchain Services,5,0.6,INFORMATION-TECHNOLOGY:0.8; FINANCE:0.3
+Pipeline Transportation,5,0.4,
+Glass Product Manufacturing,5,0.6,
+Warehousing,5,0.2,
+Loan Brokers,5,0.6,BANKING:0.9
+Retail Books and Printed News,5,0.4,SALES:0.5
+"Water, Waste, Steam, and Air Conditioning Services",5,1.0,
+Packaging & Containers,5,0.2,
+Wholesale Chemical and Allied Products,5,0.4,
+Accommodation and Food Services,5,1.0,CHEF:0.7
+Personal Care Services,5,0.4,FITNESS:0.3
+Medical and Diagnostic Laboratories,4,0.25,HEALTHCARE:0.9
+Wholesale Apparel and Sewing Supplies,4,0.5,APPAREL:0.9
+Correctional Institutions,4,0.75,
+Animation and Post-production,4,0.75,DIGITAL-MEDIA:0.9; DESIGNER:0.5
+Veterinary,4,1.0,HEALTHCARE:0.6; AGRICULTURE:0.3
+Caterers,4,0.75,CHEF:1.0
+Seafood Product Manufacturing,4,0.75,
+Wineries,4,1.0,AGRICULTURE:0.6; CHEF:0.3
+Spring and Wire Product Manufacturing,4,1.0,
+Wholesale Raw Farm Products,4,0.75,AGRICULTURE:0.8
+Janitorial Services,4,0.25,
+Legislative Offices,4,0.0,ADVOCATE:0.5; PUBLIC-RELATIONS:0.4
+Commercial and Industrial Equipment Rental,4,0.5,
+Conservation Programs,3,0.0,AGRICULTURE:0.4
+Retail Florists,3,0.333,AGRICULTURE:0.4; SALES:0.4
+Utility System Construction,3,1.0,CONSTRUCTION:1.0; ENGINEERING:0.4
+Communications Equipment Manufacturing,3,0.667,
+Turned Products and Fastener Manufacturing,3,0.667,
+Wholesale Machinery,3,1.0,
+Household Services,3,0.0,
+Performing Arts and Spectator Sports,3,0.667,ARTS:0.9
+Museums,3,0.0,ARTS:1.0
+Wind Electric Power Generation,3,0.0,ENGINEERING:0.7
+Magnetic and Optical Media Manufacturing,3,1.0,
+Personal and Laundry Services,3,0.333,
+"Boilers, Tanks, and Shipping Container Manufacturing",3,0.667,
+Horticulture,3,1.0,AGRICULTURE:1.0
+Retail Recyclable Materials & Used Merchandise,3,1.0,
+Desktop Computing Software Products,3,1.0,INFORMATION-TECHNOLOGY:1.0
+Baked Goods Manufacturing,3,0.333,CHEF:0.5
+"Bed-and-Breakfasts, Hostels, Homestays",2,0.0,CHEF:0.4
+Retail Musical Instruments,2,0.5,ARTS:0.5; SALES:0.4
+Amusement Parks and Arcades,2,1.0,
+Wholesale Paper Products,2,0.5,
+Wholesale Footwear,2,1.0,APPAREL:0.8
+Pension Funds,2,0.5,FINANCE:0.8
+Wholesale Drugs and Sundries,2,0.5,
+Credit Intermediation,2,0.5,BANKING:0.9
+Securities and Commodity Exchanges,2,0.5,FINANCE:0.9
+Urban Transit Services,2,0.5,
+Paper & Forest Products,2,0.5,
+Theater Companies,2,0.5,ARTS:1.0
+Wholesale Photography Equipment and Supplies,2,0.5,
+Mattress and Blinds Manufacturing,2,0.0,
+Nonresidential Building Construction,2,1.0,CONSTRUCTION:1.0
+Online Media,2,1.0,DIGITAL-MEDIA:1.0
+Transportation Equipment Manufacturing,2,0.0,
+Abrasives and Nonmetallic Minerals Manufacturing,1,1.0,
+Waste Treatment and Disposal,1,1.0,
+Public Assistance Programs,1,1.0,
+Mobile Gaming Apps,1,1.0,
+"Metal Valve, Ball, and Roller Manufacturing",1,0.0,
+Maritime,1,1.0,
+Household and Institutional Furniture Manufacturing,1,1.0,
+Dairy,1,0.0,AGRICULTURE:0.8
+Building Equipment Contractors,1,1.0,CONSTRUCTION:1.0
+Zoos and Botanical Gardens,1,0.0,AGRICULTURE:0.4; ARTS:0.3

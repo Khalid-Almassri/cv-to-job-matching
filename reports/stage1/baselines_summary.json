@@ -1,0 +1,14 @@
+{
+  "tfidf_lr": {
+    "best_C": 500,
+    "val_macro_f1": 0.5494002083315013,
+    "test_macro_f1": 0.6065562813976751,
+    "test_accuracy": 0.6380697050938338
+  },
+  "tfidf_svm": {
+    "best_C": 5,
+    "val_macro_f1": 0.5705770113802232,
+    "test_macro_f1": 0.6310810200781302,
+    "test_accuracy": 0.6568364611260054
+  }
+}

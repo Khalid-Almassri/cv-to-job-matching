@@ -1,0 +1,171 @@
+{
+  "model": "sbert_all-MiniLM-L6-v2_lr",
+  "val": {
+    "accuracy": 0.5860215053763441,
+    "macro_f1": 0.5592627581027683,
+    "weighted_f1": 0.5791033211569918
+  },
+  "test": {
+    "accuracy": 0.6273458445040214,
+    "macro_f1": 0.6054160187625475,
+    "weighted_f1": 0.619565985682245
+  },
+  "test_per_class": {
+    "ACCOUNTANT": {
+      "precision": 0.5161290322580645,
+      "recall": 0.8888888888888888,
+      "f1-score": 0.6530612244897959,
+      "support": 18.0
+    },
+    "ADVOCATE": {
+      "precision": 0.5,
+      "recall": 0.3888888888888889,
+      "f1-score": 0.4375,
+      "support": 18.0
+    },
+    "AGRICULTURE": {
+      "precision": 0.4,
+      "recall": 0.2222222222222222,
+      "f1-score": 0.2857142857142857,
+      "support": 9.0
+    },
+    "APPAREL": {
+      "precision": 0.5384615384615384,
+      "recall": 0.5,
+      "f1-score": 0.5185185185185185,
+      "support": 14.0
+    },
+    "ARTS": {
+      "precision": 0.4117647058823529,
+      "recall": 0.4666666666666667,
+      "f1-score": 0.4375,
+      "support": 15.0
+    },
+    "AUTOMOBILE": {
+      "precision": 0.3333333333333333,
+      "recall": 0.8,
+      "f1-score": 0.47058823529411764,
+      "support": 5.0
+    },
+    "AVIATION": {
+      "precision": 0.8333333333333334,
+      "recall": 0.8333333333333334,
+      "f1-score": 0.8333333333333334,
+      "support": 18.0
+    },
+    "BANKING": {
+      "precision": 0.75,
+      "recall": 0.5294117647058824,
+      "f1-score": 0.6206896551724138,
+      "support": 17.0
+    },
+    "BPO": {
+      "precision": 0.5,
+      "recall": 0.6666666666666666,
+      "f1-score": 0.5714285714285714,
+      "support": 3.0
+    },
+    "BUSINESS-DEVELOPMENT": {
+      "precision": 0.5263157894736842,
+      "recall": 0.5555555555555556,
+      "f1-score": 0.5405405405405406,
+      "support": 18.0
+    },
+    "CHEF": {
+      "precision": 0.6842105263157895,
+      "recall": 0.7222222222222222,
+      "f1-score": 0.7027027027027027,
+      "support": 18.0
+    },
+    "CONSTRUCTION": {
+      "precision": 0.65,
+      "recall": 0.7647058823529411,
+      "f1-score": 0.7027027027027027,
+      "support": 17.0
+    },
+    "CONSULTANT": {
+      "precision": 0.5714285714285714,
+      "recall": 0.2222222222222222,
+      "f1-score": 0.32,
+      "support": 18.0
+    },
+    "DESIGNER": {
+      "precision": 0.75,
+      "recall": 0.5625,
+      "f1-score": 0.6428571428571429,
+      "support": 16.0
+    },
+    "DIGITAL-MEDIA": {
+      "precision": 0.5,
+      "recall": 0.42857142857142855,
+      "f1-score": 0.46153846153846156,
+      "support": 14.0
+    },
+    "ENGINEERING": {
+      "precision": 0.9166666666666666,
+      "recall": 0.6111111111111112,
+      "f1-score": 0.7333333333333333,
+      "support": 18.0
+    },
+    "FINANCE": {
+      "precision": 0.8181818181818182,
+      "recall": 0.5,
+      "f1-score": 0.6206896551724138,
+      "support": 18.0
+    },
+    "FITNESS": {
+      "precision": 0.7777777777777778,
+      "recall": 0.7777777777777778,
+      "f1-score": 0.7777777777777778,
+      "support": 18.0
+    },
+    "HEALTHCARE": {
+      "precision": 0.5789473684210527,
+      "recall": 0.6111111111111112,
+      "f1-score": 0.5945945945945946,
+      "support": 18.0
+    },
+    "HR": {
+      "precision": 0.7142857142857143,
+      "recall": 0.9375,
+      "f1-score": 0.8108108108108109,
+      "support": 16.0
+    },
+    "INFORMATION-TECHNOLOGY": {
+      "precision": 0.6666666666666666,
+      "recall": 0.8888888888888888,
+      "f1-score": 0.7619047619047619,
+      "support": 18.0
+    },
+    "PUBLIC-RELATIONS": {
+      "precision": 0.8571428571428571,
+      "recall": 0.75,
+      "f1-score": 0.8,
+      "support": 16.0
+    },
+    "SALES": {
+      "precision": 0.5,
+      "recall": 0.5555555555555556,
+      "f1-score": 0.5263157894736842,
+      "support": 18.0
+    },
+    "TEACHER": {
+      "precision": 0.631578947368421,
+      "recall": 0.8,
+      "f1-score": 0.7058823529411765,
+      "support": 15.0
+    }
+  },
+  "encoder": "sentence-transformers/all-MiniLM-L6-v2",
+  "head": "lr",
+  "best_param": 5,
+  "val_grid": {
+    "0.1": 0.47,
+    "0.5": 0.526,
+    "1": 0.5367,
+    "2": 0.551,
+    "5": 0.5593,
+    "10": 0.5452,
+    "20": 0.5216
+  }
+}

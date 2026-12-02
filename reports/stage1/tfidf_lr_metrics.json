@@ -1,0 +1,170 @@
+{
+  "model": "tfidf_lr",
+  "val": {
+    "accuracy": 0.6021505376344086,
+    "macro_f1": 0.5494002083315013,
+    "weighted_f1": 0.5834138878747126
+  },
+  "test": {
+    "accuracy": 0.6380697050938338,
+    "macro_f1": 0.6065562813976751,
+    "weighted_f1": 0.6200808379720433
+  },
+  "test_per_class": {
+    "ACCOUNTANT": {
+      "precision": 0.5,
+      "recall": 0.8333333333333334,
+      "f1-score": 0.625,
+      "support": 18.0
+    },
+    "ADVOCATE": {
+      "precision": 0.6666666666666666,
+      "recall": 0.4444444444444444,
+      "f1-score": 0.5333333333333333,
+      "support": 18.0
+    },
+    "AGRICULTURE": {
+      "precision": 0.625,
+      "recall": 0.5555555555555556,
+      "f1-score": 0.5882352941176471,
+      "support": 9.0
+    },
+    "APPAREL": {
+      "precision": 0.5,
+      "recall": 0.42857142857142855,
+      "f1-score": 0.46153846153846156,
+      "support": 14.0
+    },
+    "ARTS": {
+      "precision": 0.6,
+      "recall": 0.4,
+      "f1-score": 0.48,
+      "support": 15.0
+    },
+    "AUTOMOBILE": {
+      "precision": 1.0,
+      "recall": 0.2,
+      "f1-score": 0.3333333333333333,
+      "support": 5.0
+    },
+    "AVIATION": {
+      "precision": 0.8823529411764706,
+      "recall": 0.8333333333333334,
+      "f1-score": 0.8571428571428571,
+      "support": 18.0
+    },
+    "BANKING": {
+      "precision": 0.7222222222222222,
+      "recall": 0.7647058823529411,
+      "f1-score": 0.7428571428571429,
+      "support": 17.0
+    },
+    "BPO": {
+      "precision": 1.0,
+      "recall": 0.3333333333333333,
+      "f1-score": 0.5,
+      "support": 3.0
+    },
+    "BUSINESS-DEVELOPMENT": {
+      "precision": 0.55,
+      "recall": 0.6111111111111112,
+      "f1-score": 0.5789473684210527,
+      "support": 18.0
+    },
+    "CHEF": {
+      "precision": 0.6818181818181818,
+      "recall": 0.8333333333333334,
+      "f1-score": 0.75,
+      "support": 18.0
+    },
+    "CONSTRUCTION": {
+      "precision": 0.7647058823529411,
+      "recall": 0.7647058823529411,
+      "f1-score": 0.7647058823529411,
+      "support": 17.0
+    },
+    "CONSULTANT": {
+      "precision": 1.0,
+      "recall": 0.1111111111111111,
+      "f1-score": 0.2,
+      "support": 18.0
+    },
+    "DESIGNER": {
+      "precision": 0.6666666666666666,
+      "recall": 0.625,
+      "f1-score": 0.6451612903225806,
+      "support": 16.0
+    },
+    "DIGITAL-MEDIA": {
+      "precision": 0.5833333333333334,
+      "recall": 0.5,
+      "f1-score": 0.5384615384615384,
+      "support": 14.0
+    },
+    "ENGINEERING": {
+      "precision": 0.6666666666666666,
+      "recall": 0.6666666666666666,
+      "f1-score": 0.6666666666666666,
+      "support": 18.0
+    },
+    "FINANCE": {
+      "precision": 0.6923076923076923,
+      "recall": 0.5,
+      "f1-score": 0.5806451612903226,
+      "support": 18.0
+    },
+    "FITNESS": {
+      "precision": 0.65,
+      "recall": 0.7222222222222222,
+      "f1-score": 0.6842105263157895,
+      "support": 18.0
+    },
+    "HEALTHCARE": {
+      "precision": 0.5,
+      "recall": 0.5,
+      "f1-score": 0.5,
+      "support": 18.0
+    },
+    "HR": {
+      "precision": 0.7894736842105263,
+      "recall": 0.9375,
+      "f1-score": 0.8571428571428571,
+      "support": 16.0
+    },
+    "INFORMATION-TECHNOLOGY": {
+      "precision": 0.6666666666666666,
+      "recall": 1.0,
+      "f1-score": 0.8,
+      "support": 18.0
+    },
+    "PUBLIC-RELATIONS": {
+      "precision": 0.5909090909090909,
+      "recall": 0.8125,
+      "f1-score": 0.6842105263157895,
+      "support": 16.0
+    },
+    "SALES": {
+      "precision": 0.4,
+      "recall": 0.4444444444444444,
+      "f1-score": 0.42105263157894735,
+      "support": 18.0
+    },
+    "TEACHER": {
+      "precision": 0.6842105263157895,
+      "recall": 0.8666666666666667,
+      "f1-score": 0.7647058823529411,
+      "support": 15.0
+    }
+  },
+  "best_C": 500,
+  "val_grid": {
+    "1": 0.5237,
+    "5": 0.5251,
+    "20": 0.5335,
+    "50": 0.5424,
+    "100": 0.5376,
+    "200": 0.534,
+    "500": 0.5494
+  },
+  "n_features": 221543
+}

@@ -1,0 +1,13 @@
+direction,method,n_relevant_results,mismatch_rate,mean_abs_gap,job_more_senior,job_more_junior
+cv2job,tfidf,2427,0.3581,1.2468,0.089,0.2691
+cv2job,bm25,2428,0.3736,1.2586,0.098,0.2755
+cv2job,biencoder,2448,0.4036,1.3276,0.067,0.3366
+cv2job,crossencoder,2382,0.364,1.2603,0.0798,0.2842
+cv2job,crossencoder_ft,2584,0.3866,1.3084,0.0704,0.3162
+cv2job,random relevant (baseline),18650,0.4263,1.4425,0.0957,0.3306
+job2cv,tfidf,4409,0.4278,1.455,0.0692,0.3586
+job2cv,bm25,5188,0.431,1.4626,0.065,0.366
+job2cv,biencoder,6078,0.4513,1.5038,0.0772,0.3741
+job2cv,crossencoder,5753,0.4281,1.4286,0.0744,0.3537
+job2cv,crossencoder_ft,6777,0.4502,1.5075,0.0819,0.3683
+job2cv,random relevant (baseline),48854,0.4396,1.496,0.0966,0.343

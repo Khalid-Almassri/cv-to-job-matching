@@ -1,0 +1,21 @@
+# Large / regenerable artefacts (rebuild with src/pipeline.py)
+data/
+models/
+logs/
+colab/*.zip
+colab/stage3_ce_bundle/
+
+# Python / notebooks
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+~$*

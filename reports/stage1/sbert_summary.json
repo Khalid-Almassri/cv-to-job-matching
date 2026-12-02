@@ -1,0 +1,14 @@
+{
+  "sbert_all-MiniLM-L6-v2_lr": {
+    "best_param": 5,
+    "val_macro_f1": 0.5592627581027683,
+    "test_macro_f1": 0.6054160187625475,
+    "test_accuracy": 0.6273458445040214
+  },
+  "sbert_all-MiniLM-L6-v2_mlp": {
+    "best_param": 0.01,
+    "val_macro_f1": 0.5380468835352803,
+    "test_macro_f1": 0.5906977921737571,
+    "test_accuracy": 0.6300268096514745
+  }
+}

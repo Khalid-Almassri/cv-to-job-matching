@@ -1,0 +1,210 @@
+{
+  "model": "bert_sliding_window",
+  "val": {
+    "accuracy": 0.728494623655914,
+    "macro_f1": 0.6838335410365426,
+    "weighted_f1": 0.7199004454522785
+  },
+  "test": {
+    "accuracy": 0.774798927613941,
+    "macro_f1": 0.7515050073998203,
+    "weighted_f1": 0.7663653868616029
+  },
+  "test_per_class": {
+    "ACCOUNTANT": {
+      "precision": 0.5925925925925926,
+      "recall": 0.8888888888888888,
+      "f1-score": 0.7111111111111111,
+      "support": 18.0
+    },
+    "ADVOCATE": {
+      "precision": 0.6666666666666666,
+      "recall": 0.5555555555555556,
+      "f1-score": 0.6060606060606061,
+      "support": 18.0
+    },
+    "AGRICULTURE": {
+      "precision": 1.0,
+      "recall": 0.4444444444444444,
+      "f1-score": 0.6153846153846154,
+      "support": 9.0
+    },
+    "APPAREL": {
+      "precision": 0.75,
+      "recall": 0.42857142857142855,
+      "f1-score": 0.5454545454545454,
+      "support": 14.0
+    },
+    "ARTS": {
+      "precision": 0.6,
+      "recall": 0.6,
+      "f1-score": 0.6,
+      "support": 15.0
+    },
+    "AUTOMOBILE": {
+      "precision": 1.0,
+      "recall": 0.8,
+      "f1-score": 0.8888888888888888,
+      "support": 5.0
+    },
+    "AVIATION": {
+      "precision": 0.8571428571428571,
+      "recall": 1.0,
+      "f1-score": 0.9230769230769231,
+      "support": 18.0
+    },
+    "BANKING": {
+      "precision": 0.9333333333333333,
+      "recall": 0.8235294117647058,
+      "f1-score": 0.875,
+      "support": 17.0
+    },
+    "BPO": {
+      "precision": 0.5,
+      "recall": 0.3333333333333333,
+      "f1-score": 0.4,
+      "support": 3.0
+    },
+    "BUSINESS-DEVELOPMENT": {
+      "precision": 0.7391304347826086,
+      "recall": 0.9444444444444444,
+      "f1-score": 0.8292682926829268,
+      "support": 18.0
+    },
+    "CHEF": {
+      "precision": 0.9333333333333333,
+      "recall": 0.7777777777777778,
+      "f1-score": 0.8484848484848485,
+      "support": 18.0
+    },
+    "CONSTRUCTION": {
+      "precision": 0.8421052631578947,
+      "recall": 0.9411764705882353,
+      "f1-score": 0.8888888888888888,
+      "support": 17.0
+    },
+    "CONSULTANT": {
+      "precision": 0.5,
+      "recall": 0.3888888888888889,
+      "f1-score": 0.4375,
+      "support": 18.0
+    },
+    "DESIGNER": {
+      "precision": 0.8235294117647058,
+      "recall": 0.875,
+      "f1-score": 0.8484848484848485,
+      "support": 16.0
+    },
+    "DIGITAL-MEDIA": {
+      "precision": 0.875,
+      "recall": 0.5,
+      "f1-score": 0.6363636363636364,
+      "support": 14.0
+    },
+    "ENGINEERING": {
+      "precision": 0.8333333333333334,
+      "recall": 0.8333333333333334,
+      "f1-score": 0.8333333333333334,
+      "support": 18.0
+    },
+    "FINANCE": {
+      "precision": 0.8333333333333334,
+      "recall": 0.5555555555555556,
+      "f1-score": 0.6666666666666666,
+      "support": 18.0
+    },
+    "FITNESS": {
+      "precision": 0.8421052631578947,
+      "recall": 0.8888888888888888,
+      "f1-score": 0.8648648648648649,
+      "support": 18.0
+    },
+    "HEALTHCARE": {
+      "precision": 0.8095238095238095,
+      "recall": 0.9444444444444444,
+      "f1-score": 0.8717948717948718,
+      "support": 18.0
+    },
+    "HR": {
+      "precision": 0.75,
+      "recall": 0.9375,
+      "f1-score": 0.8333333333333334,
+      "support": 16.0
+    },
+    "INFORMATION-TECHNOLOGY": {
+      "precision": 0.9444444444444444,
+      "recall": 0.9444444444444444,
+      "f1-score": 0.9444444444444444,
+      "support": 18.0
+    },
+    "PUBLIC-RELATIONS": {
+      "precision": 0.7777777777777778,
+      "recall": 0.875,
+      "f1-score": 0.8235294117647058,
+      "support": 16.0
+    },
+    "SALES": {
+      "precision": 0.64,
+      "recall": 0.8888888888888888,
+      "f1-score": 0.7441860465116279,
+      "support": 18.0
+    },
+    "TEACHER": {
+      "precision": 0.8,
+      "recall": 0.8,
+      "f1-score": 0.8,
+      "support": 15.0
+    }
+  },
+  "config": {
+    "model_name": "bert-base-uncased",
+    "truncation": "sliding_window",
+    "max_length": 512,
+    "head_tokens": 128,
+    "window_stride": 256,
+    "epochs": 5,
+    "lr": 2e-05,
+    "batch_size": 16,
+    "grad_accum_steps": 1,
+    "warmup_ratio": 0.1,
+    "weight_decay": 0.01,
+    "class_weighted_loss": true,
+    "early_stopping_patience": 2,
+    "fp16": true,
+    "num_workers": 2
+  },
+  "best_val_macro_f1": 0.6838335410365426,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 2.594113920416151,
+      "val_macro_f1": 0.5543204358050927,
+      "epoch_seconds": 179.34781694412231
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.495538604007196,
+      "val_macro_f1": 0.6608527607543636,
+      "epoch_seconds": 178.3242588043213
+    },
+    {
+      "epoch": 3,
+      "train_loss": 1.0598223355239031,
+      "val_macro_f1": 0.6827138612855924,
+      "epoch_seconds": 178.26575446128845
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.7906264070638274,
+      "val_macro_f1": 0.6794829584028625,
+      "epoch_seconds": 178.17376589775085
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.6268050259067899,
+      "val_macro_f1": 0.6838335410365426,
+      "epoch_seconds": 178.188618183136
+    }
+  ],
+  "device": "cuda"
+}

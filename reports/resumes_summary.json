@@ -1,0 +1,49 @@
+{
+  "raw": 2484,
+  "html_parse_fallbacks": 1,
+  "dropped_too_short": 1,
+  "dropped_duplicates": 2,
+  "final": 2481,
+  "split_counts": {
+    "train": 1736,
+    "test": 373,
+    "val": 372
+  },
+  "category_counts": {
+    "INFORMATION-TECHNOLOGY": 120,
+    "BUSINESS-DEVELOPMENT": 119,
+    "ADVOCATE": 118,
+    "ACCOUNTANT": 118,
+    "ENGINEERING": 118,
+    "CHEF": 118,
+    "FINANCE": 117,
+    "FITNESS": 117,
+    "AVIATION": 116,
+    "SALES": 116,
+    "BANKING": 115,
+    "HEALTHCARE": 115,
+    "CONSULTANT": 115,
+    "CONSTRUCTION": 112,
+    "PUBLIC-RELATIONS": 111,
+    "HR": 110,
+    "DESIGNER": 107,
+    "ARTS": 103,
+    "TEACHER": 102,
+    "APPAREL": 97,
+    "DIGITAL-MEDIA": 96,
+    "AGRICULTURE": 63,
+    "AUTOMOBILE": 36,
+    "BPO": 22
+  },
+  "title_contains_category_rate": 0.6316001612253124,
+  "median_tokens": 711.0,
+  "seniority_counts": {
+    "senior": 1292,
+    "lead": 483,
+    "mid": 258,
+    "director": 168,
+    "entry": 116,
+    "executive": 93,
+    "intern": 71
+  }
+}
